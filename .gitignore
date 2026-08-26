@@ -1,0 +1,7 @@
+.DS_Store
+._*
+.fseventsd/
+.Spotlight-V100/
+.Trashes/
+*.bak-*
+opencore-*.txt
